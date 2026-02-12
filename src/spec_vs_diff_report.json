@@ -1,0 +1,65 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-12T22:15:36.726Z",
+  "summary": "Diff adds a React marketing landing page with header, hero, multiple sections, and footer using the specified images and an earthy theme. Core content about sourcing, rural artisans, retailers, and founding/location is present, but the diff also introduces Internet Identity/auth-related infrastructure and a Caffeine.ai attribution link that were not requested.",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "Homepage contains clear sections describing what Urban Desi is and its offline marketplace model (bulk buying direct-from-certified manufacturers, curated home furnishings & decor, connecting rural handmade artisans to urban India).",
+      "reason": "While \"HowItWorksSection\" describes the bridge from rural artisans to urban stores and mentions direct-from-certified manufacturers and bulk buying, the dedicated \"OurStorySection\" copy shown focuses on \"shop the look\"/\"lifestyle upgrade\" messaging and does not clearly explain the offline marketplace model or Urban Desi's role as an offline marketplace in its primary narrative section.",
+      "evidence": [
+        "frontend/src/components/OurStorySection.tsx",
+        "frontend/src/components/HowItWorksSection.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication/provider wiring and actor/react-query hooks (auth/account-related infrastructure) added to the app.",
+      "reason": "BuildRequest explicitly lists user accounts/authentication flows as non-goals (beyond what the template may already include), and the marketing site requirements do not request authentication or identity integration.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Caffeine.ai footer attribution link with UTM tracking parameters.",
+      "reason": "Not requested by any requirement; introduces an external link/tracking behavior in the footer that is unrelated to the Urban Desi marketing content requirements.",
+      "evidence": [
+        "frontend/src/components/UrbanDesiFooter.tsx"
+      ]
+    },
+    {
+      "description": "Added an empty backend canister/module (backend/main.mo) despite the request being purely a frontend marketing site.",
+      "reason": "No backend functionality is requested in the BuildRequest; adding backend scaffolding is out of scope for the stated requirements.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.66,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/ArtisanCraftsSection.tsx",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/HowItWorksSection.tsx",
+    "frontend/src/components/OurStoreSection.tsx",
+    "frontend/src/components/OurStorySection.tsx",
+    "frontend/src/components/UrbanDesiFooter.tsx",
+    "frontend/src/components/UrbanDesiHeader.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

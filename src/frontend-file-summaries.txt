@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component that orchestrates the Urban Desi marketing website layout with header, hero, story, how-it-works, artisan crafts, store sections, and footer.",
+  "frontend/src/components/UrbanDesiHeader.tsx": "Fixed header component with Urban Desi logo, smooth-scroll navigation to page sections, and responsive mobile menu using Sheet component.",
+  "frontend/src/components/HeroSection.tsx": "Hero section featuring Image 3.jpg as the primary visual with overlay gradient, headline copy about Urban Desi's marketplace, and CTA buttons for navigation.",
+  "frontend/src/components/OurStorySection.tsx": "Section explaining Urban Desi's brand story, lifestyle upgrade messaging, and three value propositions (curated with love, quality assured, effortless style) using Card components.",
+  "frontend/src/components/HowItWorksSection.tsx": "Section detailing the four-step process from rural artisans to urban stores, company founding details (2023, Mumbai), and mission statement about the offline marketplace platform.",
+  "frontend/src/components/ArtisanCraftsSection.tsx": "Grid showcase of eight Indian artisan crafts with images, titles, descriptions, and regional origins (Bastar Terracotta, Molela, Bankura, Karnataka embroidery, Khavada pottery, etc.).",
+  "frontend/src/components/OurStoreSection.tsx": "Section featuring the Urban Desi store photo (Image 2) with location details (Mumbai), offerings description, and retailer partnership information in Card layouts.",
+  "frontend/src/components/UrbanDesiFooter.tsx": "Footer with Urban Desi logo, company details (founded 2023, Mumbai), service descriptions, and Caffeine.ai attribution with UTM tracking.",
+  "frontend/src/index.css": "Global styles with earthy OKLCH color system (terracotta primary, warm sand secondary, ochre accent) for light and dark modes, plus typography and utility classes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with warm color palette, custom font families (Inter, Playfair Display), warm shadow utilities, and maintaining all shadcn/ui design tokens.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for future React Query hooks; currently empty as no backend data fetching is required for this static marketing site."
+}

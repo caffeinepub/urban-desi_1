@@ -1,0 +1,201 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Urban Desi responsive marketing landing page (React + TS + Tailwind + shadcn/ui)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a mobile-first landing homepage in English explaining Urban Desi’s offline marketplace model and company details (founded 2023, Mumbai, India).",
+      "acceptanceCriteria": [
+        "Homepage contains clear sections describing: (1) what Urban Desi is, (2) how sourcing works (direct-from-factory / certified manufacturers), (3) who it serves (offline stores/retailers and/or buyers), (4) focus on rural artisans to urban markets, (5) founded 2023 and Mumbai, India.",
+        "Layout is mobile-first and works cleanly on mobile, tablet, and desktop widths.",
+        "No placeholder lorem ipsum is shown in primary content areas."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the main single-page marketing layout with header, hero, and structured sections (What we do, How sourcing works, Who we serve, Artisan-to-urban bridge, Company details founded 2023 / Mumbai), plus footer; use shadcn-ui components (e.g., Card, Button, Separator) to keep styling consistent—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Ensure document metadata (title already set) supports the marketing homepage and remains English-only (e.g., confirm lang, title, and basic meta are appropriate for a landing page)."
+        },
+        {
+          "path": "frontend/src/hooks/useInternetIdentity.tsx",
+          "operation": "create",
+          "description": "Create a minimal InternetIdentityProvider wrapper matching the import used in frontend/src/main.tsx so the app boots cleanly without adding new authentication UX beyond what the template expects."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Include the uploaded Urban Desi logo as an unmodified static asset and render it in header and footer.",
+      "acceptanceCriteria": [
+        "\"Image 1.png\" is included as a static asset and rendered in the header and footer.",
+        "Logo is displayed without any visual modifications (no color changes, no filters, no cropping, no added text).",
+        "Logo remains legible on light/dark backgrounds via layout (e.g., padding/background), not via modifying the logo image."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/Image 1.png",
+          "operation": "create",
+          "description": "Add the uploaded logo file as a static public asset exactly as-provided (no edits)."
+        },
+        {
+          "path": "frontend/src/components/UrbanDesiHeader.tsx",
+          "operation": "create",
+          "description": "Create a responsive header/navigation component that displays the logo image (no cropping/filters) and supports on-page section navigation; use shadcn-ui components (e.g., Button) for consistent interactions—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/UrbanDesiFooter.tsx",
+          "operation": "create",
+          "description": "Create a footer component that reuses the same unmodified logo asset and includes basic company details; use shadcn-ui components (e.g., Separator) for consistent styling—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the new UrbanDesiHeader and UrbanDesiFooter into the homepage layout so the logo appears in both locations—verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Use the uploaded Image 3.jpg as the primary hero image on initial page load with responsive handling.",
+      "acceptanceCriteria": [
+        "Homepage hero section prominently displays \"Image 3.jpg\" as the first/main image visible on page load.",
+        "Hero image is responsive (uses appropriate object-fit/contain/cover behavior) and does not appear stretched or pixelated."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/Image 3.jpg",
+          "operation": "create",
+          "description": "Add Image 3.jpg as a static public asset for the hero section."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create a hero section component that renders Image 3.jpg as the first/primary visual with responsive sizing/aspect handling; use shadcn-ui components (e.g., Button) for primary CTAs—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire HeroSection into the top of the homepage content so it is the first/main image visible on load—verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add a dedicated 'Our Store' section using the uploaded store photo with supporting English copy and responsive layout.",
+      "acceptanceCriteria": [
+        "A dedicated section labeled clearly (e.g., \"Our Store\") displays \"Image 2 Urban Desi Store.png\" with supporting English text.",
+        "The section is responsive and the image is not distorted."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/Image 2 Urban Desi Store.png",
+          "operation": "create",
+          "description": "Add the store photo as a static public asset."
+        },
+        {
+          "path": "frontend/src/components/OurStoreSection.tsx",
+          "operation": "create",
+          "description": "Create an 'Our Store' section component that displays the store photo with English supporting text and consistent responsive image handling; use shadcn-ui components (e.g., Card) for content framing—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire OurStoreSection into the homepage flow and ensure header navigation can scroll to it if applicable—verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Distribute all remaining uploaded images across relevant homepage sections with meaningful English alt text and consistent aspect handling.",
+      "acceptanceCriteria": [
+        "Each listed image is included as a static asset and visibly used at least once on the site in an appropriate section.",
+        "Images include meaningful alt text in English.",
+        "No image appears stretched; consistent aspect-ratio handling is applied."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/images (23).jpeg",
+          "operation": "create",
+          "description": "Add supporting image as a static public asset for homepage sections."
+        },
+        {
+          "path": "frontend/public/assets/images (24).jpeg",
+          "operation": "create",
+          "description": "Add supporting image as a static public asset for homepage sections."
+        },
+        {
+          "path": "frontend/public/assets/images (22).jpeg",
+          "operation": "create",
+          "description": "Add supporting image as a static public asset for homepage sections."
+        },
+        {
+          "path": "frontend/public/assets/images (26).jpeg",
+          "operation": "create",
+          "description": "Add supporting image as a static public asset for homepage sections."
+        },
+        {
+          "path": "frontend/public/assets/images (21).jpeg",
+          "operation": "create",
+          "description": "Add supporting image as a static public asset for homepage sections."
+        },
+        {
+          "path": "frontend/public/assets/handicrafts.jpg.jpg",
+          "operation": "create",
+          "description": "Add supporting image as a static public asset for homepage sections."
+        },
+        {
+          "path": "frontend/public/assets/A9924-Handicraft-industry-of-Maharashtra-Image-4.jpg",
+          "operation": "create",
+          "description": "Add supporting image as a static public asset for homepage sections."
+        },
+        {
+          "path": "frontend/public/assets/premium_photo-1679811672048-9d4b810a7588.jpeg",
+          "operation": "create",
+          "description": "Add supporting image as a static public asset for homepage sections."
+        },
+        {
+          "path": "frontend/src/components/SupportingVisualSections.tsx",
+          "operation": "create",
+          "description": "Create additional homepage sections (e.g., Artisan Spotlight, Craft Stories, Product Categories) that each render the listed images at least once with meaningful English alt text and consistent aspect-ratio handling; use shadcn-ui components (e.g., Card) for grids and content blocks—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire SupportingVisualSections into the homepage so all supporting visuals are displayed at least once and accessible in normal scroll flow—verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Define and apply an earthy, artisan-forward visual theme (colors, typography, spacing, component styles) across the site using Tailwind/shadcn conventions.",
+      "acceptanceCriteria": [
+        "Site uses a consistent palette and typography across header, hero, sections, and footer.",
+        "Design feels intentional and cohesive (consistent button styles, headings, section spacing).",
+        "Theme does not rely on a blue/purple default gradient aesthetic."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create global Tailwind layers and define cohesive CSS variables (shadcn-style) for an earthy artisan palette, typography defaults, and consistent section spacing utilities."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions as needed to support the earthy brand styling (e.g., additional named colors/shadows/typography defaults) while staying within the existing Tailwind + shadcn approach."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply consistent layout primitives (max-width container, section spacing, heading hierarchy, button variants) across all homepage sections; use shadcn-ui components to avoid a template look—verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

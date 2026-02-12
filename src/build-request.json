@@ -1,0 +1,124 @@
+{
+  "kind": "build_request",
+  "title": "Build Urban Desi marketing website using provided logo and photos",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive Urban Desi marketing website (landing-style) that explains the offline marketplace model: bulk buying direct-from-certified manufacturers, curated home furnishings & decor, connecting rural handmade artisans to urban India; include company details (founded 2023, based in Mumbai, India). All user-facing copy must be in English.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "we are into bulk buying from manufactures to other offline stores and currently we are making a offline market place platform store which catered rural handmade artisans to urban cities of india. Founded in 2023 and based in Mumbai, India, the company operates as a curated, direct-from-factory marketplace for home furnishings and decor."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage contains clear sections describing: (1) what Urban Desi is, (2) how sourcing works (direct-from-factory / certified manufacturers), (3) who it serves (offline stores/retailers and/or buyers), (4) focus on rural artisans to urban markets, (5) founded 2023 and Mumbai, India.",
+        "Layout is mobile-first and works cleanly on mobile, tablet, and desktop widths.",
+        "No placeholder lorem ipsum is shown in primary content areas."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add the uploaded brand logo file \"Image 1.png\" to the site and use it in the header/navigation and footer without changing any element of the logo (no edits, recolors, cropping, overlays, or re-typing).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "please use it in my website and don't change any element of my logo keep it same."
+        ]
+      },
+      "acceptanceCriteria": [
+        "\"Image 1.png\" is included as a static asset and rendered in the header and footer.",
+        "Logo is displayed without any visual modifications (no color changes, no filters, no cropping, no added text).",
+        "Logo remains legible on light/dark backgrounds via layout (e.g., padding/background), not via modifying the logo image."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Use the uploaded image \"Image 3.jpg\" as the primary first (hero) image on the main homepage.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "for main website to represent use image 3 to be use as a first image"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage hero section prominently displays \"Image 3.jpg\" as the first/main image visible on page load.",
+        "Hero image is responsive (uses appropriate object-fit/contain/cover behavior) and does not appear stretched or pixelated."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create an 'Our Store' / 'Owns Shop' section that uses the uploaded store photo \"Image 2 Urban Desi Store.png\".",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "im also attaching my store image 2 use in website owns shop"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A dedicated section labeled clearly (e.g., \"Our Store\") displays \"Image 2 Urban Desi Store.png\" with supporting English text.",
+        "The section is responsive and the image is not distorted."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Place the remaining uploaded images across relevant homepage sections (e.g., Craft Stories / Artisan Spotlight / Categories) as supporting visuals: \"images (23).jpeg\", \"images (24).jpeg\", \"images (22).jpeg\", \"images (26).jpeg\", \"images (21).jpeg\", \"handicrafts.jpg.jpg\", \"A9924-Handicraft-industry-of-Maharashtra-Image-4.jpg\", \"premium_photo-1679811672048-9d4b810a7588.jpeg\".",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "also im attaching other images to use on the website pages in different sections"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each listed image is included as a static asset and visibly used at least once on the site in an appropriate section.",
+        "Images include meaningful alt text in English.",
+        "No image appears stretched; consistent aspect-ratio handling is applied."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Establish and apply a coherent visual theme suitable for an Indian handmade/home decor brand (earthy artisan feel): define consistent colors, typography, spacing, and component styles across the site; avoid default/template look.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Site uses a consistent palette and typography across header, hero, sections, and footer.",
+        "Design feels intentional and cohesive (consistent button styles, headings, section spacing).",
+        "Theme does not rely on a blue/purple default gradient aesthetic."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify the uploaded logo file \"Image 1.png\" (no edits of any kind).",
+    "Keep all frontend work within the existing React + TypeScript + Tailwind + shadcn component composition approach; do not edit any paths marked immutable by the platform."
+  ],
+  "nonGoals": [
+    "Implementing full e-commerce (cart/checkout/payments/shipping).",
+    "User accounts/authentication flows beyond what the template may already include.",
+    "Admin dashboard or inventory management.",
+    "Integrating third-party services (email, WhatsApp, social APIs, maps, external databases)."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

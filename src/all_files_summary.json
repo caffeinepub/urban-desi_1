@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no logic.",
+  "feature_evidence.json": "Feature evidence report listing implemented features, associated files, components, and test IDs.",
+  "frontend-file-summaries.txt": "Lookup file providing brief descriptions of each frontend component and config file.",
+  "frontend/index.css": "Tailwind base and theme variable definitions for light/dark mode with custom color tokens.",
+  "frontend/index.html": "Base HTML file mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Main React layout assembling header, hero, story, how-it-works, crafts, store, and footer sections.",
+  "frontend/src/components/ArtisanCraftsSection.tsx": "Grid section displaying eight artisan crafts with images, titles, regions, and descriptions.",
+  "frontend/src/components/HeroSection.tsx": "Hero banner using Image 3.jpg with headline, description, and scroll-linked CTA buttons.",
+  "frontend/src/components/HowItWorksSection.tsx": "Explains the four-step supply chain and mission using cards with icons and text.",
+  "frontend/src/components/OurStoreSection.tsx": "Store showcase section using the store image, with location, offerings, and retailer info cards.",
+  "frontend/src/components/OurStorySection.tsx": "Renders a marketing section with story text and three feature cards using icons and styled components.",
+  "frontend/src/components/UrbanDesiFooter.tsx": "Displays a footer with brand info, about sections, and a dynamic year plus a caffeine.ai credit link.",
+  "frontend/src/components/UrbanDesiHeader.tsx": "Implements a responsive header with scroll-based styling, navigation links, and a mobile menu sheet.",
+  "frontend/src/hooks/useActor.ts": "Creates and manages a backend actor based on Internet Identity, refetching dependent queries on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides context and helpers for managing Internet Identity login, stored identities, and auth status.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file exporting nothing for future React Query hooks.",
+  "frontend/src/index.css": "Defines Tailwind base styles and custom OKLCH color variables plus utility classes for layout.",
+  "frontend/src/main.tsx": "Bootstraps the React app with QueryClient and InternetIdentityProvider, then renders App.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending colors, typography, container settings, animations, and theme customization.",
+  "project_state.json": "Contains the project’s state, including metadata, existing website feature definitions, referenced images, and pending new feature requests for the Urban Desi marketing site."
+}

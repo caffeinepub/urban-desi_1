@@ -1,0 +1,120 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-responsive-urban-desi-marketing-website-landing-style-that-explains-the-offline-marketplace-model-bulk-buying-direct-from-certified-manufacturers-curated-home-furnishings-decor-connecting-rural-handmade-artisans-to-urban-india-include-company-details-founded-2023-based-in-mumbai-india-all-user-facing-copy-must-be-in-english",
+      "featureTitle": "Create a responsive Urban Desi marketing website (landing-style) that explains the offline marketplace model: bulk buying direct-from-certified manufacturers, curated home furnishings & decor, connecting rural handmade artisans to urban India; include company details (founded 2023, based in Mumbai, India). All user-facing copy must be in English.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-uploaded-brand-logo-file-image-1-png-to-the-site-and-use-it-in-the-header-navigation-and-footer-without-changing-any-element-of-the-logo-no-edits-recolors-cropping-overlays-or-re-typing",
+      "featureTitle": "Add the uploaded brand logo file \"Image 1.png\" to the site and use it in the header/navigation and footer without changing any element of the logo (no edits, recolors, cropping, overlays, or re-typing).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/UrbanDesiFooter.tsx",
+        "frontend/src/components/UrbanDesiHeader.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-use-the-uploaded-image-image-3-jpg-as-the-primary-first-hero-image-on-the-main-homepage",
+      "featureTitle": "Use the uploaded image \"Image 3.jpg\" as the primary first (hero) image on the main homepage.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-our-store-owns-shop-section-that-uses-the-uploaded-store-photo-image-2-urban-desi-store-png",
+      "featureTitle": "Create an 'Our Store' / 'Owns Shop' section that uses the uploaded store photo \"Image 2 Urban Desi Store.png\".",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/OurStoreSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-place-the-remaining-uploaded-images-across-relevant-homepage-sections-e-g-craft-stories-artisan-spotlight-categories-as-supporting-visuals-images-23-jpeg-images-24-jpeg-images-22-jpeg-images-26-jpeg-images-21-jpeg-handicrafts-jpg-jpg-a9924-handicraft-industry-of-maharashtra-image-4-jpg-premium-photo-1679811672048-9d4b810a7588-jpeg",
+      "featureTitle": "Place the remaining uploaded images across relevant homepage sections (e.g., Craft Stories / Artisan Spotlight / Categories) as supporting visuals: \"images (23).jpeg\", \"images (24).jpeg\", \"images (22).jpeg\", \"images (26).jpeg\", \"images (21).jpeg\", \"handicrafts.jpg.jpg\", \"A9924-Handicraft-industry-of-Maharashtra-Image-4.jpg\", \"premium_photo-1679811672048-9d4b810a7588.jpeg\".",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-establish-and-apply-a-coherent-visual-theme-suitable-for-an-indian-handmade-home-decor-brand-earthy-artisan-feel-define-consistent-colors-typography-spacing-and-component-styles-across-the-site-avoid-default-template-look",
+      "featureTitle": "Establish and apply a coherent visual theme suitable for an Indian handmade/home decor brand (earthy artisan feel): define consistent colors, typography, spacing, and component styles across the site; avoid default/template look.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

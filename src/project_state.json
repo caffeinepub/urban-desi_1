@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Urban Desi: Offline marketplace platform/website for bulk buying direct-from-manufacturer, connecting rural handmade artisans to urban cities in India. Founded 2023, based in Mumbai; curated home furnishings & decor brand with storytelling and quality focus.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-urban-desi-marketing-website-landing-style-that-explains-the-offline-marketplace-model-bulk-buying-direct-from-certified-manufacturers-curated-home-furnishings-decor-connecting-rural-handmade-artisans-to-urban-india-include-company-details-founded-2023-based-in-mumbai-india-all-user-facing-copy-must-be-in-english",
+      "title": "Create a responsive Urban Desi marketing website (landing-style) that explains the offline marketplace model: bulk buying direct-from-certified manufacturers, curated home furnishings & decor, connecting rural handmade artisans to urban India; include company details (founded 2023, based in Mumbai, India). All user-facing copy must be in English.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-uploaded-brand-logo-file-image-1-png-to-the-site-and-use-it-in-the-header-navigation-and-footer-without-changing-any-element-of-the-logo-no-edits-recolors-cropping-overlays-or-re-typing",
+      "title": "Add the uploaded brand logo file \"Image 1.png\" to the site and use it in the header/navigation and footer without changing any element of the logo (no edits, recolors, cropping, overlays, or re-typing).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-use-the-uploaded-image-image-3-jpg-as-the-primary-first-hero-image-on-the-main-homepage",
+      "title": "Use the uploaded image \"Image 3.jpg\" as the primary first (hero) image on the main homepage.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-our-store-owns-shop-section-that-uses-the-uploaded-store-photo-image-2-urban-desi-store-png",
+      "title": "Create an 'Our Store' / 'Owns Shop' section that uses the uploaded store photo \"Image 2 Urban Desi Store.png\".",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-place-the-remaining-uploaded-images-across-relevant-homepage-sections-e-g-craft-stories-artisan-spotlight-categories-as-supporting-visuals-images-23-jpeg-images-24-jpeg-images-22-jpeg-images-26-jpeg-images-21-jpeg-handicrafts-jpg-jpg-a9924-handicraft-industry-of-maharashtra-image-4-jpg-premium-photo-1679811672048-9d4b810a7588-jpeg",
+      "title": "Place the remaining uploaded images across relevant homepage sections (e.g., Craft Stories / Artisan Spotlight / Categories) as supporting visuals: \"images (23).jpeg\", \"images (24).jpeg\", \"images (22).jpeg\", \"images (26).jpeg\", \"images (21).jpeg\", \"handicrafts.jpg.jpg\", \"A9924-Handicraft-industry-of-Maharashtra-Image-4.jpg\", \"premium_photo-1679811672048-9d4b810a7588.jpeg\".",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-establish-and-apply-a-coherent-visual-theme-suitable-for-an-indian-handmade-home-decor-brand-earthy-artisan-feel-define-consistent-colors-typography-spacing-and-component-styles-across-the-site-avoid-default-template-look",
+      "title": "Establish and apply a coherent visual theme suitable for an Indian handmade/home decor brand (earthy artisan feel): define consistent colors, typography, spacing, and component styles across the site; avoid default/template look.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create Urban Desi website for offline marketplace platform (bulk buying/direct-from-factory), showcasing rural artisans to urban India; include About/brand messaging (founded 2023, Mumbai).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Use provided brand logo (Image 1 PNG) on the website with no modifications to any elements.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Use provided store image (Image 2) on the website for the 'own shop'/store section.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Use provided main hero/first image (Image 3) as the primary first image on the main website/homepage.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Place additional provided images across relevant website pages/sections as supporting visuals.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Urban Desi",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
